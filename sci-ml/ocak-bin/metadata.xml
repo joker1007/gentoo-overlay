@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>kakyoin.hierophant@gmail.com</email>
+		<name>joker1007</name>
+	</maintainer>
+	<longdescription>
+		Ocak is an LLM inference engine and API server written in Rust. It runs GGUF models
+		on the GPU through its own Vulkan compute kernels and serves OpenAI and Anthropic
+		compatible APIs. This ebuild installs the official prebuilt binaries (ocak, ocakd)
+		and a systemd user unit for ocakd.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">Mechres/ocak</remote-id>
+	</upstream>
+</pkgmetadata>
