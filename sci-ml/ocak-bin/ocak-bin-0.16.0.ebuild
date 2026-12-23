@@ -11,6 +11,8 @@ SRC_URI="https://github.com/Mechres/ocak/releases/download/v${PV}/ocak-v${PV}-x8
 S="${WORKDIR}"
 
 LICENSE="MIT"
+# Statically linked Rust crates, see THIRD-PARTY-LICENSES.txt
+LICENSE+=" Apache-2.0 BSD CDLA-Permissive-2.0 ISC MPL-2.0 Unicode-3.0 ZLIB"
 SLOT="0"
 KEYWORDS="~amd64"
 RESTRICT="strip test"
@@ -26,7 +28,7 @@ QA_PREBUILT="usr/bin/ocak usr/bin/ocakd"
 
 src_install() {
 	dobin ocak ocakd
-	dodoc README.md
+	dodoc README.md THIRD-PARTY-LICENSES.txt
 	systemd_douserunit "${FILESDIR}"/ocakd.service
 }
 
